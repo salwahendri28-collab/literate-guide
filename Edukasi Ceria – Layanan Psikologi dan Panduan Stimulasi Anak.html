@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edukasi Ceria – Layanan Psikologi dan Panduan Stimulasi Anak</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#fbfaf6;--surf:#fff;--ink:#1d2b2b;--mute:#566767;--teal:#0f5b5b;--sun:#f2b632;--line:#e3e0d5;--tealtx:#fff;--soft:#eef5f3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10191a;--surf:#172425;--ink:#eef2ef;--mute:#a7b8b5;--teal:#5fc2b8;--line:#2b3c3d;--tealtx:#10191a;--soft:#1b2c2d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10191a;--surf:#172425;--ink:#eef2ef;--mute:#a7b8b5;--teal:#5fc2b8;--line:#2b3c3d;--tealtx:#10191a;--soft:#1b2c2d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Nunito,system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:12px 5vw;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+.brand{font-weight:800;font-size:20px}nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:8px 13px;border-radius:99px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a[aria-current=page]{background:var(--teal);color:var(--tealtx)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+main{max-width:980px;margin:0 auto;padding:28px 5vw 64px}
+h1{font-size:clamp(28px,6vw,46px);line-height:1.12;margin:0 0 12px;font-weight:800}h2{font-size:23px;margin:30px 0 12px}p{max-width:62ch}
+.lead{color:var(--mute);font-size:18px}.sm{font-size:15px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:18px}.soft{background:var(--soft)}.wide{grid-column:1/-1}
+.hero{background:var(--teal);color:var(--tealtx);border-radius:24px;padding:28px 24px;margin-bottom:18px}
+.hero .lead{color:inherit;opacity:.9}
+.btn{font:inherit;font-weight:800;padding:12px 20px;border:0;border-radius:12px;background:var(--sun);color:#1d2b2b;cursor:pointer;text-decoration:none;display:inline-block;margin:10px 8px 0 0}
+.btn.alt{background:none;color:var(--teal);border:2px solid var(--teal)}.hero .btn.alt{color:var(--tealtx);border-color:var(--tealtx)}
+input[type=date]{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surf);color:var(--ink)}
+label{font-weight:600;display:block;margin:0 0 4px}
+.ages{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.ages button,.chip{font:inherit;font-weight:800;padding:12px 18px;border-radius:14px;border:2px solid var(--teal);background:var(--surf);color:var(--ink);cursor:pointer}
+.ages button[aria-pressed=true],.chip[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#1d2b2b}
+.act{border-left:6px solid var(--c);background:var(--surf);border-radius:12px;border:1px solid var(--line);border-left-width:6px;margin:10px 0;padding:4px 14px}
+.act summary{cursor:pointer;font-weight:800;padding:10px 0;display:flex;gap:8px;align-items:center;justify-content:space-between}
+.act dl{margin:0 0 8px}.act dt{font-weight:800;font-size:14px;color:var(--mute);margin-top:6px}.act dd{margin:0}
+.ic{border:1px solid var(--line);background:none;color:var(--ink);border-radius:10px;padding:4px 10px;font:inherit;cursor:pointer}
+.ic[aria-pressed=true]{background:var(--teal);color:var(--tealtx);border-color:var(--teal)}
+.asp{font-weight:800;font-size:19px;margin:22px 0 4px}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:360px}.bar i{display:block;height:100%;background:var(--teal)}
+.note{background:var(--soft);border-left:5px solid var(--sun);padding:12px 16px;border-radius:8px;color:var(--mute);margin-top:22px;max-width:70ch}
+ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
+details.tip{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:4px 16px;margin:10px 0}details.tip summary{cursor:pointer;font-weight:800;padding:10px 0}
+footer{padding:24px 5vw;color:var(--mute);border-top:1px solid var(--line);font-size:15px}.who{font-weight:800;color:var(--ink);margin-top:6px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">🌱 Edukasi Ceria</div>
+<nav aria-label="Menu utama"><a href="#beranda" data-r="beranda">Beranda</a><a href="#panduan" data-r="panduan">Panduan</a><a href="#tips" data-r="tips">Tips Harian</a><a href="#rumah" data-r="rumah">Di Rumah</a></nav>
+</header>
+<main>
+<section id="beranda" data-view>
+<div class="hero">
+<h1>Bermain, belajar, dan tumbuh bersama</h1>
+<p class="lead">Panduan stimulasi anak usia 0–5 tahun dari Edukasi Ceria, layanan psikologi di Drien Rampak, Aceh Barat. Cocok untuk orang tua yang menitipkan atau mendampingkan anak bersama kami.</p>
+<a class="btn" href="#panduan">Lihat Panduan</a><a class="btn alt" href="https://edukasiceria.vercel.app" target="_blank" rel="noopener">Website Edukasi Ceria</a>
+</div>
+<div class="grid">
+<div class="card"><h3>Berapa usia si kecil?</h3><label for="dob">Tanggal lahir anak</label><input type="date" id="dob"><p id="agetxt" class="sm" role="status"></p><a class="btn" id="goage" href="#panduan" hidden>Buka panduan usia ini</a></div>
+<div class="card soft"><h3>💡 Ide bermain hari ini</h3><div id="idea"></div><button class="btn alt" id="more" style="color:var(--teal);border-color:var(--teal)">Ide lain</button></div>
+</div>
+<h2>Layanan Edukasi Ceria</h2>
+<div class="grid"><div class="card"><h3>Konsultasi</h3><p>Konsultasi dan konsultasi anak.</p></div><div class="card"><h3>Asesmen</h3><p>Tes IQ, kesiapan sekolah, minat bakat, dan kepribadian.</p></div><div class="card"><h3>Screening tumbuh kembang</h3><p>Memantau perkembangan anak bersama psikolog.</p></div><div class="card"><h3>Terapi dan Montessori</h3><p>Terapi anak berkebutuhan khusus dan Montessori Program.</p></div><div class="card"><h3>Edukasi orang tua</h3><p>Psikoedukasi, Parenting Class, dan Sharing Class.</p></div></div>
+<p class="note">Informasi lengkap layanan dan pemesanan ada di website Edukasi Ceria.</p>
+</section>
+
+<section id="panduan" data-view hidden>
+<h1>Panduan stimulasi</h1>
+<p class="lead">Pilih usia anak, lalu coba kegiatan yang cocok. Tandai ✓ jika sudah dicoba dan ★ untuk favorit.</p>
+<div class="ages" id="ages" role="group" aria-label="Pilih usia anak"></div>
+<p class="sm" id="prog"></p><div class="bar" aria-hidden="true"><i id="pbar" style="width:0"></i></div>
+<div style="margin-top:14px"><button class="chip" id="favf" aria-pressed="false">★ Hanya favorit</button></div>
+<div class="card soft" id="ciri" style="margin-top:14px"></div>
+<div id="acts"></div>
+<div class="grid" style="margin-top:20px"><div class="card" id="tipsage"></div><div class="card" id="aman" style="border-left:6px solid var(--sun)"></div></div>
+<p class="note">Panduan ini bersifat umum dan edukatif. Setiap anak berkembang dengan kecepatan berbeda dan tidak menggantikan <em>screening</em> atau diagnosis. Jika Ibu/Bapak khawatir, konsultasikan dengan psikolog atau tenaga kesehatan.</p>
+</section>
+
+<section id="tips" data-view hidden>
+<h1>Tips harian</h1>
+<p class="lead">Hal sehari-hari yang sering ditanyakan orang tua.</p>
+<details class="tip"><summary>😴 Rutinitas tidur</summary><p>Buat jam tidur yang sama setiap hari, redupkan lampu, dan lakukan kegiatan tenang seperti membaca buku atau bernyanyi pelan sebelum tidur.</p></details>
+<details class="tip"><summary>🍚 Waktu makan</summary><p>Ajak anak makan bersama keluarga, kenalkan makanan baru sedikit demi sedikit, dan hindari memaksa. Suasana yang tenang membuat anak lebih mau mencoba.</p></details>
+<details class="tip"><summary>😤 Saat anak tantrum</summary><p>Tetap tenang, pastikan anak aman, dan temani. Akui perasaannya (“Kamu kesal ya”), lalu ajak bicara setelah ia reda.</p></details>
+<details class="tip"><summary>📱 Penggunaan gawai</summary><p>Hindari gawai untuk bayi. Pada anak 2–5 tahun, batasi sekitar satu jam sehari, pilih tontonan yang sesuai usia, dan dampingi anak.</p></details>
+<details class="tip"><summary>🗣️ Memuji dengan tepat</summary><p>Puji usaha dan prosesnya, misalnya “Kamu sudah berusaha menyusun balok itu”, bukan hanya hasil akhirnya.</p></details>
+</section>
+
+<section id="rumah" data-view hidden>
+<h1>Di rumah bersama Edukasi Ceria</h1>
+<p class="lead">Untuk orang tua yang menitipkan atau mendampingkan anak di Edukasi Ceria.</p>
+<div class="grid">
+<div class="card"><h3>Sebelum berangkat</h3><ul><li>Pastikan anak cukup tidur dan sudah makan.</li><li>Ceritakan dengan gembira bahwa hari ini ia akan ke Edukasi Ceria.</li><li>Bawa perlengkapan yang diminta pengelola.</li><li>Catat hal yang ingin ditanyakan kepada guru atau psikolog.</li></ul></div>
+<div class="card"><h3>Sepulang dari sana</h3><ul><li>Tanyakan, “Apa yang paling seru hari ini?”</li><li>Ulangi kegiatan sederhana di rumah lewat bagian Panduan.</li><li>Catat perubahan kecil yang Ibu/Bapak lihat pada anak.</li><li>Tanyakan arahan lanjutan langsung kepada guru atau psikolog.</li></ul></div>
+</div>
+<div class="card soft" style="margin-top:14px"><h3>Ada pertanyaan?</h3><p>Untuk saran yang sesuai dengan kondisi anak, hubungi Edukasi Ceria.</p><a class="btn" id="wa" target="_blank" rel="noopener">Hubungi Edukasi Ceria</a></div>
+</section>
+</main>
+<footer>Sistem informasi <em>parenting</em> Edukasi Ceria.<div class="who">Salwa Febrina Hendri · Universitas Teuku Umar</div></footer>
+<script>
+var ASP=[['Motorik','🏃','#e07a3f'],['Bahasa','💬','#3f7fe0'],['Kognitif','🧩','#8a5ad6'],['Sosial-emosional','💛','#d6567a']];
+var AGES=[
+{k:'0–12 bulan',ciri:['Mulai menatap wajah dan tersenyum membalas','Mengikuti benda dengan mata dan menoleh ke arah suara','Mengoceh, lalu belajar tengkurap, duduk, dan merangkak'],
+tips:['Bermain 10–15 menit lalu istirahat; perhatikan tanda bayi lelah.','Hindari memberi gawai pada bayi; interaksi langsung jauh lebih bermanfaat.'],aman:'Jauhkan benda kecil yang bisa tertelan, awasi saat tengkurap, dan tidurkan bayi terlentang.',
+acts:[[0,'Tummy time','Alas atau kain bersih','3–5 menit','Letakkan bayi tengkurap saat terjaga dan diawasi, lalu taruh mainan di depannya agar kepalanya terangkat.','Menguatkan leher, bahu, dan punggung.'],
+[0,'Meraih mainan','Mainan ringan yang aman','5 menit','Dudukkan bayi bersandar, dekatkan mainan sedikit di luar jangkauan agar ia berusaha meraih.','Melatih koordinasi mata dan tangan.'],
+[1,'Ajak ngobrol','Tidak perlu alat','Saat mandi atau ganti popok','Ceritakan apa yang sedang dilakukan, tirukan celotehnya, lalu beri jeda agar ia “menjawab”.','Dasar bahasa dan kedekatan dengan orang tua.'],
+[1,'Lagu dan buku bergambar','Buku kain atau papan','5 menit','Nyanyikan lagu sederhana dan tunjuk gambar sambil menyebut namanya.','Memperkaya kosakata dan pendengaran.'],
+[2,'Ciluk-ba','Kain kecil atau tangan','3 menit','Tutup wajah dengan kain, lalu buka sambil berkata “ba!”. Ulangi dengan ekspresi ceria.','Memahami bahwa benda tetap ada walau tak terlihat.'],
+[2,'Ikuti mainan','Mainan berwarna cerah','3 menit','Gerakkan mainan perlahan ke kiri dan kanan agar mata bayi mengikuti.','Melatih fokus dan perhatian.'],
+[3,'Tatap dan peluk','Tidak perlu alat','Saat menyusui atau menyuapi','Tatap mata bayi, tersenyum, dan peluk dengan hangat.','Membangun rasa aman dan kelekatan.'],
+[3,'Respons tangisan','Tidak perlu alat','Kapan saja','Datangi bayi dengan tenang dan bicara lembut saat ia menangis.','Bayi belajar bahwa kebutuhannya didengar.']]},
+{k:'1–2 tahun',ciri:['Mulai berdiri dan berjalan, awalnya dengan pegangan','Menunjuk benda yang diinginkan dan memahami perintah sederhana','Mengucapkan beberapa kata'],
+tips:['Ulangi kegiatan yang sama; anak belajar dari pengulangan.','Beri aturan singkat dan konsisten, hindari terlalu banyak larangan.'],aman:'Amankan benda kecil, kabel, dan tangga; awasi saat anak mulai berjalan.',
+acts:[[0,'Berdiri dan melangkah','Perabot yang kokoh','5 menit','Pegang kedua tangan anak dan ajak melangkah, lalu biarkan ia berpegangan pada perabot yang stabil.','Menguatkan kaki dan keseimbangan.'],
+[0,'Masukkan dan keluarkan','Wadah dan benda besar yang aman','5–10 menit','Ajak anak memasukkan benda ke wadah lalu menuangkannya kembali.','Melatih koordinasi tangan.'],
+[1,'Sebut nama benda','Benda di sekitar rumah','Sepanjang hari','Pegang benda, sebut namanya dengan jelas, lalu minta anak menunjuknya.','Menambah kosakata.'],
+[1,'Buku bergambar','Buku bergambar tebal','5 menit','Tunjuk gambar dan tirukan suara hewan bersama.','Menumbuhkan minat membaca dan bahasa.'],
+[2,'Menumpuk balok','Balok atau kardus kecil','5 menit','Tumpuk 2–3 balok, lalu biarkan anak merobohkannya dan mencoba sendiri.','Melatih koordinasi dan sebab-akibat.'],
+[2,'Cari mainan','Kain dan mainan','5 menit','Sembunyikan mainan di bawah kain dan minta anak mencarinya.','Melatih ingatan dan berpikir.'],
+[3,'Bermain bersama','Mainan favorit anak','10 menit','Duduk sejajar, ikuti permainan anak, dan beri pujian atas usahanya.','Rasa percaya diri dan kedekatan.'],
+[3,'Terima kasih dan melambai','Tidak perlu alat','Tiap hari','Contohkan melambai dan mengucap terima kasih, lalu ajak anak menirukan.','Dasar sopan santun dan interaksi sosial.']]},
+{k:'2–3 tahun',ciri:['Berjalan lancar, mulai berlari dan menendang bola','Menyusun kalimat dua sampai tiga kata','Ingin melakukan banyak hal sendiri'],
+tips:['Saat anak mengamuk, tetap tenang dan temani sampai reda, baru ajak bicara.','Batasi dan dampingi waktu layar bila anak menontonnya.'],aman:'Awasi saat memanjat dan bermain di luar rumah; simpan obat dan bahan pembersih.',
+acts:[[0,'Menendang bola','Bola ringan','10 menit','Letakkan bola, contohkan menendang, lalu bergantian dengan anak.','Melatih keseimbangan dan koordinasi kaki.'],
+[0,'Meremas adonan','Play dough atau adonan tepung yang aman','10 menit','Ajak anak meremas, menekan, dan membentuk bola.','Menguatkan otot jari.'],
+[1,'Tanya “ini apa?”','Benda di rumah','5 menit','Tunjuk benda, tunggu jawaban anak, lalu perluas menjadi kalimat dua sampai tiga kata.','Melatih kalimat sederhana.'],
+[1,'Lagu bergerak','Lagu anak','5 menit','Nyanyikan lagu dengan gerakan dan minta anak menirukan.','Melatih bahasa dan mengikuti arahan.'],
+[2,'Cocokkan bentuk dan warna','Benda atau kartu berwarna','10 menit','Kelompokkan benda yang warnanya sama bersama anak.','Melatih mengenal ciri benda.'],
+[2,'Puzzle besar','Puzzle 2–4 keping','10 menit','Bantu anak memasang kepingan, lalu biarkan ia mencoba sendiri.','Melatih ketekunan dan logika.'],
+[3,'Bermain bergiliran','Bola atau mainan','5–10 menit','Ucapkan “giliran kakak, giliran Ibu” saat bergantian bermain.','Melatih sabar dan berbagi.'],
+[3,'Sebut perasaan','Tidak perlu alat','Saat anak kesal atau senang','Katakan “kamu marah ya”, temani, lalu ajak tenang bersama.','Anak belajar mengenali emosi.']]},
+{k:'3–5 tahun',ciri:['Berlari, melompat, dan mulai menggunakan gunting anak','Bercerita dengan kalimat yang lebih panjang dan banyak bertanya “mengapa”','Mulai bermain peran dan bermain bersama teman'],
+tips:['Beri pujian pada usaha, bukan hanya hasil.','Siapkan rutinitas harian yang jelas agar anak merasa aman.'],aman:'Awasi penggunaan gunting dan alat gambar, serta saat bermain di luar rumah.',
+acts:[[0,'Halang rintang di rumah','Bantal, kursi, atau tali','10–15 menit','Susun rintangan aman, lalu ajak anak melompat, merangkak, dan berjalan lurus.','Melatih keseimbangan dan kekuatan.'],
+[0,'Menggunting','Gunting anak dan kertas','10 menit','Ajak menggunting garis lurus lalu lengkung dengan pengawasan.','Melatih kontrol tangan untuk menulis.'],
+[1,'Bercerita tentang hari ini','Tidak perlu alat','5–10 menit','Minta anak bercerita tentang harinya, lalu ajukan satu atau dua pertanyaan lanjutan.','Melatih bercerita dan berpikir runtut.'],
+[1,'Baca cerita bersama','Buku cerita','10 menit','Berhenti di tengah cerita dan tanya “lalu apa ya?”.','Menambah kosakata dan imajinasi.'],
+[2,'Menghitung benda','Sendok, sandal, atau kancing','5–10 menit','Hitung benda bersama, lalu minta anak mengambil sejumlah tertentu.','Mengenal angka dan jumlah.'],
+[2,'Mencocokkan kartu','Kartu gambar buatan sendiri','10 menit','Letakkan kartu terbalik dan cari pasangan gambar yang sama.','Melatih ingatan dan konsentrasi.'],
+[3,'Bermain peran','Kain atau alat dapur mainan','10–15 menit','Berpura-pura menjadi dokter atau penjual, lalu ikuti peran anak.','Melatih empati dan bahasa.'],
+[3,'Berbagi dan menunggu giliran','Mainan yang bisa dimainkan berdua','10 menit','Bermain berdua dan latih anak menunggu serta berbagi.','Melatih kesabaran dan kerja sama.']]}
+];
+var $=function(i){return document.getElementById(i)};
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var WA='';
+var S={dob:'',done:{},fav:{}},cur=0,favOnly=false;
+try{var r=localStorage.getItem('ec');if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+function save(){try{localStorage.setItem('ec',JSON.stringify(S))}catch(e){}}
+function grp(m){return m<12?0:m<24?1:m<36?2:3}
+function months(d){var n=new Date(),b=new Date(d);if(isNaN(b)||b>n)return -1;return (n.getFullYear()-b.getFullYear())*12+n.getMonth()-b.getMonth()-(n.getDate()<b.getDate()?1:0)}
+function ageInfo(){
+ var m=S.dob?months(S.dob):-1;
+ if(m<0){$('agetxt').textContent=S.dob?'Tanggal lahir tidak valid.':'Isi tanggal lahir agar panduan usia yang tepat terbuka otomatis. Data hanya tersimpan di perangkat ini.';$('goage').hidden=true;return null}
+ var g=grp(m),y=Math.floor(m/12);
+ $('agetxt').textContent='Usia si kecil: '+(y?y+' tahun ':'')+(m%12)+' bulan'+(m>=60?' (di atas 5 tahun; ditampilkan panduan 3–5 tahun).':'. Panduan untuk '+AGES[g].k+'.');
+ $('goage').hidden=false;return g;
+}
+function idea(){
+ var g=ageInfo();if(g==null)g=0;var a=AGES[g].acts,k=Math.floor(Math.random()*a.length),x=a[k];
+ $('idea').innerHTML='<p style="margin:0"><b>'+esc(x[1])+'</b> ('+AGES[g].k+')</p><p class="sm" style="margin:4px 0 0">'+esc(x[4])+'</p>';
+}
+function renderAges(){
+ $('ages').innerHTML=AGES.map(function(x,i){return '<button data-i="'+i+'" aria-pressed="'+(i===cur)+'">'+x.k+'</button>'}).join('');
+ var g=AGES[cur],tot=g.acts.length,d=g.acts.filter(function(_,i){return S.done[cur+'-'+i]}).length;
+ $('prog').textContent='Sudah dicoba '+d+' dari '+tot+' kegiatan';$('pbar').style.width=(d/tot*100)+'%';
+ $('ciri').innerHTML='<h3 style="margin:0 0 4px">Yang umum terlihat pada usia ini</h3><ul>'+g.ciri.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul><p class="sm">Setiap anak berkembang dengan kecepatannya sendiri.</p>';
+ var h='';
+ ASP.forEach(function(a,ai){
+  var items=g.acts.map(function(x,i){return {x:x,i:i}}).filter(function(o){return o.x[0]===ai&&(!favOnly||S.fav[cur+'-'+o.i])});
+  if(!items.length)return;
+  h+='<div class="asp" style="color:'+a[2]+'">'+a[1]+' '+a[0]+'</div>';
+  items.forEach(function(o){var id=cur+'-'+o.i,x=o.x;
+   h+='<details class="act" style="--c:'+a[2]+'"><summary><span>'+esc(x[1])+'</span><span><button class="ic" data-d="'+id+'" aria-pressed="'+!!S.done[id]+'" aria-label="Sudah dicoba: '+esc(x[1])+'">✓</button> <button class="ic" data-f="'+id+'" aria-pressed="'+!!S.fav[id]+'" aria-label="Favorit: '+esc(x[1])+'">★</button></span></summary><dl><dt>Alat</dt><dd>'+esc(x[2])+'</dd><dt>Durasi</dt><dd>'+esc(x[3])+'</dd><dt>Cara</dt><dd>'+esc(x[4])+'</dd><dt>Manfaat</dt><dd>'+esc(x[5])+'</dd></dl></details>'});
+ });
+ $('acts').innerHTML=h||'<p class="sm">Belum ada favorit pada usia ini.</p>';
+ $('tipsage').innerHTML='<h3>Tips untuk orang tua</h3><ul>'+g.tips.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul>';
+ $('aman').innerHTML='<h3>Perhatikan keamanan</h3><p style="margin:0">'+esc(g.aman)+'</p>';
+}
+function route(){
+ var h=(location.hash||'#beranda').slice(1);if(['beranda','panduan','tips','rumah'].indexOf(h)<0)h='beranda';
+ [].forEach.call(document.querySelectorAll('[data-view]'),function(s){s.hidden=s.id!==h});
+ [].forEach.call(document.querySelectorAll('nav a'),function(a){if(a.dataset.r===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ window.scrollTo(0,0);
+}
+$('ages').addEventListener('click',function(e){var b=e.target.closest('button');if(b){cur=+b.dataset.i;renderAges()}});
+$('acts').addEventListener('click',function(e){var b=e.target.closest('.ic');if(!b)return;e.preventDefault();e.stopPropagation();var k=b.dataset.d?'done':'fav',id=b.dataset.d||b.dataset.f;S[k][id]=!S[k][id];save();var open=[].map.call(document.querySelectorAll('.act[open] summary span:first-child'),function(s){return s.textContent});renderAges();[].forEach.call(document.querySelectorAll('.act'),function(d){if(open.indexOf(d.querySelector('summary span').textContent)>=0)d.open=true})});
+$('favf').onclick=function(){favOnly=!favOnly;this.setAttribute('aria-pressed',favOnly);renderAges()};
+$('dob').value=S.dob||'';$('dob').max=new Date().toISOString().slice(0,10);
+$('dob').onchange=function(){S.dob=this.value;save();var g=ageInfo();if(g!=null)cur=g;idea();renderAges()};
+$('more').onclick=idea;
+$('goage').onclick=function(){var g=ageInfo();if(g!=null){cur=g;renderAges()}};
+var msg='Assalamualaikum, saya orang tua dari anak yang dititipkan di Edukasi Ceria dan ingin bertanya tentang tumbuh kembang anak saya.';
+$('wa').href=WA?'https://wa.me/'+WA+'?text='+encodeURIComponent(msg):'https://edukasiceria.vercel.app';
+window.addEventListener('hashchange',route);
+var g0=ageInfo();if(g0!=null)cur=g0;idea();renderAges();route();
+</script>
+</body>
+</html>
